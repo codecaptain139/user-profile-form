@@ -1,0 +1,13 @@
+.form-group{
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+input{
+  width: 250px;
+}
+
+.preview{
+  margin-top: 35px;
+}
